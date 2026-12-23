@@ -48,3 +48,12 @@ demonstrated.
 Use the root `Makefile` and the service package manifests to select the Python and web checks.
 Relevant test directories are `api/tests/`, `agent-gateway/tests/`, and web `__tests__` directories.
 A live identity provider, database, and device gateway are required for manual integration.
+
+## License
+
+Dual licensed.
+
+- **AGPL-3.0-only:** free for personal use, education, research and prototyping. You can also ship it if you publish your source as the [AGPL](LICENSE) requires.
+- **Production license:** for products that keep their source closed, contact info@soccentric.com.
+
+Third-party code in this repository keeps its own license.
